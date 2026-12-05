@@ -1,3 +1,5 @@
+//sherman lee, initial homepage once logged in to display translator
+
 import "./page.css";
 import { cookies } from "next/headers";
 import Translator from "./components/Translator";

@@ -26,7 +26,8 @@ export default async function SongPage({ params }: PageProps<"/song/[id]">) {
 
     return (
         <main className="home-page">
-            <Translator song={{ title: song.title, artist: song.artist, duration: song.duration, lines }} />
+            <Translator  />
         </main>
     );
 }
+//song={{ title: song.title, artist: song.artist, duration: song.duration, lines }}
