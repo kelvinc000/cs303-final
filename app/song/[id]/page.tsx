@@ -31,3 +31,4 @@ export default async function SongPage({ params }: PageProps<"/song/[id]">) {
     );
 }
 //song={{ title: song.title, artist: song.artist, duration: song.duration, lines }}
+//removed from return statement but may have changed function
